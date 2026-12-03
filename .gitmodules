@@ -4,7 +4,7 @@
 	branch = HEAD
 [submodule "dsa"]
 	path = dsa
-	url = https://github.com/cran/dsa
+	url = https://github.com/danielollech/dsa
 [submodule "seastests"]
 	path = seastests
 	url = https://github.com/cran/seastests
