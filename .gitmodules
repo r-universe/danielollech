@@ -10,7 +10,7 @@
 	url = https://github.com/cran/seastests
 [submodule "stlpro"]
 	path = stlpro
-	url = https://github.com/cran/stlpro
+	url = https://github.com/danielollech/stlpro
 [submodule "tssim"]
 	path = tssim
 	url = https://github.com/cran/tssim
